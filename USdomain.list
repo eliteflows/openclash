@@ -11,3 +11,16 @@ DOMAIN-SUFFIX,bofa.com
 
 # Bank of America 官网静态资源
 DOMAIN-SUFFIX,bac-assets.com
+
+DOMAIN-SUFFIX,ultramobile.com,US
+DOMAIN-SUFFIX,gdsb.net,US
+DOMAIN-SUFFIX,mmsmvno.com,US
+
+DOMAIN-SUFFIX,ebay.com,US
+DOMAIN-SUFFIX,ebayimg.com,US
+DOMAIN-SUFFIX,ebaystatic.com,US
+DOMAIN-SUFFIX,ebaycdn.net,US
+DOMAIN-SUFFIX,ebayrtm.com,US
+DOMAIN-SUFFIX,ebayinc.com,US
+DOMAIN-SUFFIX,ebaydesc.com,US
+DOMAIN-SUFFIX,ebayadservices.com,US
