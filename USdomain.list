@@ -24,3 +24,12 @@ DOMAIN-SUFFIX,ebayrtm.com,US
 DOMAIN-SUFFIX,ebayinc.com,US
 DOMAIN-SUFFIX,ebaydesc.com,US
 DOMAIN-SUFFIX,ebayadservices.com,US
+
+# 嘉信理财
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwab.net
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,tdameritrade.com
+DOMAIN-SUFFIX,thinkorswim.com
